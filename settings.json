@@ -1,0 +1,37 @@
+{
+    "files.associations": {
+        "renv.lock": "json"
+    },
+    "editor.fontWeight": 500,
+    "editor.fontFamily": "'Fira Code','Droid Sans Mono', 'monospace', monospace",
+    "editor.lineHeight": 1.5,
+    "[r]" : { "editor.formatOnSave": true, "editor.tabSize": 4,
+        "editor.defaultFormatter": "Posit.air-vscode"
+    },
+    "keyboard.dispatch": "keyCode",
+    "terminal.integrated.inheritEnv": false,
+    "vim.handleKeys": {
+            "<C-k>": false
+        },
+        "git.enableSmartCommit": true,
+        "security.workspace.trust.untrustedFiles": "open",
+        "workbench.colorTheme": "Shades of Purple",
+        "positron.assistant.enable": true,
+        "githubIssues.queries": [
+            {
+                "label": "My Issues",
+                "query": "is:open repo:${repository} sort:created-desc",
+                "groupBy": [
+                    "milestone"
+                ]
+            },
+            {
+                "label": "Created Issues",
+                "query": "author:${user} state:open repo:${owner}/${repository} sort:created-desc"
+            },
+            {
+                "label": "Recent Issues",
+                "query": "state:open repo:${owner}/${repository} sort:updated-desc"
+            }
+        ]
+}
